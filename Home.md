@@ -34,7 +34,7 @@ OpenFPGA development made easy
 TODO
 
 ## Design source files
-TODO
+All the **design files** are locate in the [github repo](https://github.com/bqlabs/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version has been designed with Altium.
 
 ## News
 * **2016/02/19**: Initial components for mounting the prototypes has arrived! :-)
