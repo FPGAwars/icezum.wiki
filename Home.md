@@ -38,7 +38,6 @@ TODO
 
 ## News
 * **2016/02/19**: Initial components for mounting the prototypes has arrived! :-)
-
 | Image  | Description
 |--------|-----------------
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/icezum-rev1-1607-components-1.jpg|width=200px]] | Lattice ice40HX1K FPGAs
