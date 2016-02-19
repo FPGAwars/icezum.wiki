@@ -33,8 +33,8 @@ OpenFPGA development made easy
 ## Pinout
 TODO
 
-## Log
-TODO
+## News
+* **2016/02/18**: PCB Initial version (rev 1.0-1607) is sent for manufactoring. 5 units for testing. Manufacturer: [pcbway](http://www.pcbway.com/)
 
 ## Author
 
