@@ -24,6 +24,12 @@ OpenFPGA development made easy
 * 2 general purpose pushbuttons
 * 4 analogue inputs though I2C bus
 
+## Pictures
+| Image      |  Description
+|------------|--------------
+| [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png|width=400px]] | [Top view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png)
+| [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png|width=400px]] | [Bottom view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png)
+
 ## Author
 
 * Eladio Delgado Mingorance
