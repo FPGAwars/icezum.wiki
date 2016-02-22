@@ -35,9 +35,12 @@ OpenFPGA development made easy
 TODO
 
 ## Design source files
-All the **design files** are locate in the [github repo](https://github.com/bqlabs/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version has been designed with Altium.
+All the **design files** are locate in the [github repo](https://github.com/bqlabs/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version has been designed with Altium, but it will be migrated to KICAD in the future
 
 ## News
+* **2016/02/22**: Components from Farnell has arrived!
+
+
 * **2016/02/19**: Initial components for mounting the prototypes has arrived! :-)
 
 | Image  | Description
