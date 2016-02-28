@@ -38,7 +38,7 @@ TODO
 All the **design files** are locate in the [github repo](https://github.com/bqlabs/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version has been designed with Altium, but it will be migrated to KICAD in the future
 
 ## News
-* **2016/02/27**: The PCBs have been already manufactured by pcbway and they are sending them. The estimated delivery date is March 03 2016. Can't wait to have then in our hands!
+* **2016/02/27**: The **PCBs** have been already **manufactured** by pcbway and they are sending them. The **estimated delivery date** is **March 03 2016**. Can't wait to have then in our hands!
 
 * **2016/02/22**: Components from Farnell has arrived!  
   
