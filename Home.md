@@ -1,3 +1,5 @@
+![](https://github.com/bqlabs/icezum/raw/master/doc/Alhambra_in_the_evening-wikipedia-public-domain.jpg)
+
 # ICEZUM Alhambra board
 
 ![](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png)
