@@ -1,4 +1,4 @@
-# ICEZUM board
+# ICEZUM Alhambra board
 
 ![](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png)
 
