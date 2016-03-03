@@ -40,6 +40,10 @@ TODO
 All the **design files** are locate in the [github repo](https://github.com/bqlabs/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version has been designed with Altium, but it will be migrated to KICAD in the future
 
 ## News
+* **2016/03/03**: ¡The first PCBs have arrived! :-)
+
+![](https://github.com/bqlabs/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg)
+
 * **2016/02/28**: This flavour of icezum will be called **Icezum Alhambra**. The name was suggested by **Sebastián Gallardo** in [this post in the FPGA-war spanish google group](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/f1W0Vtt5NdE/LEDRSXudGwAJ). The Author (Eladio Delagado) is from a small town in **Granada**, called [Pinos del Valle](https://es.wikipedia.org/wiki/Pinos_del_Valle)
 * **2016/02/27**: The **PCBs** have been already **manufactured** by pcbway and they are sending them. The **estimated delivery date** is **March 03 2016**. Can't wait to have then in our hands!
 
