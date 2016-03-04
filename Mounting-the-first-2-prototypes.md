@@ -1,3 +1,5 @@
+[Album in google Fotos](https://photos.google.com/share/AF1QipODr7LizIBB2IDaeyY2F24tiON6UExREKbXO0AFJgHXbcxHtOiytVXB-gbcEDWxxQ?key=cE9xdzhBZXJrVmxjd3lnMU5oUWo2bGpzYS1uOHZR)
+
 ## Component classification
 
 | Picture  | Description 
