@@ -9,7 +9,7 @@
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-3.jpg|width=400px]] | Map for knowing where to place each component
 
 
-## Placing the components
+## Placing the smd components
 
 | Picture  | Description 
 |----------|------------
