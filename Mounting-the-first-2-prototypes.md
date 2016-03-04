@@ -21,4 +21,9 @@
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-9.jpg|width=400px]] | Placing the 0402s...
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-10.jpg|width=400px]] | All the smd components placed...
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-11.jpg|width=400px]] | After soldering in the oven...
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-12.jpg|width=400px]]  | Power supply test
 | [[|width=400px]] | 
+| [[|width=400px]] | 
+
+
+
