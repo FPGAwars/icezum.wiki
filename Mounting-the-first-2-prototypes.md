@@ -1,1 +1,5 @@
-TODO
+## Component classification
+
+| Picture  | Description 
+|----------|------------
+| [[|width:]]
