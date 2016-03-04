@@ -12,7 +12,7 @@ OpenFPGA development made easy
 * Open hardware
 * Compatible with the [opensource icestorm toolchain](http://www.clifford.at/icestorm/)
 * Arduino like board: similar pinout than Arduino one / [BQ zum](https://store.bq.com/es/placa-zum-core).
-* You can Reuse most of available shields
+* You can Reuse most of available Arduino / Zum shields
 * Control your robots / printbots from an FPGA
 * 12 MHZ MEMS oscillator
 * ON/OFF switch (turn off your mobile robot easily)
