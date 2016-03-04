@@ -15,7 +15,7 @@
 |----------|------------
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-5.jpg|width=400px]] | Applying the solder paste
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-4.jpg|width=400px]] | Solder paste placed!
-| [[|width=400px]] | 
-| [[|width=400px]] | 
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-6.jpg|width=400px]] | Placing the capacitors (78)
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-7.jpg|width=400px]] | All the capacitor placed!
 | [[|width=400px]] | 
 | [[|width=400px]] | 
