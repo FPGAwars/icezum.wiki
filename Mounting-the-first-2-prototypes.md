@@ -27,5 +27,7 @@
 | Picture  | Description 
 |----------|------------
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-12.jpg|width=400px]] | Smoke test
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mouting-13.jpg|width=400px]] | Power supply and consumption test
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-14.jpg|width=400px]] | Detecting test: The ftdi chip is correctly detected (Tested on windows)
 | [[|width=400px]] | 
 
