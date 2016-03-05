@@ -41,6 +41,7 @@ All the **design files** are locate in the [github repo](https://github.com/bqla
 
 ## News
 * **2016/03/04**: [Soldering and initial tests](https://github.com/bqlabs/icezum/wiki/Mounting-the-first-2-prototypes)
+
 [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-12.jpg|width=300px]]
 
 * **2016/03/03**: ¡The first PCBs have arrived! :-) ([Image](https://github.com/bqlabs/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg))
