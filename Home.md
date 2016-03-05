@@ -40,6 +40,7 @@ TODO
 All the **design files** are locate in the [github repo](https://github.com/bqlabs/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version has been designed with Altium, but it will be migrated to KICAD in the future
 
 ## News
+* **2016/03/04**: Soldering an initial test
 * **2016/03/03**: ¡The first PCBs have arrived! :-) ([Image](https://github.com/bqlabs/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg))
 
 [[https://github.com/bqlabs/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg|width=300px]]
