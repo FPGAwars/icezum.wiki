@@ -29,9 +29,11 @@
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-12.jpg|width=400px]] | Smoke test
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mouting-13.jpg|width=400px]] | Power supply and consumption test
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-14.jpg|width=400px]] | Detecting test: The ftdi chip is correctly detected (Tested on windows)
-| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-15.jpg|width=400px]] | Downloading the first bitstream (Tested on Windows)
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-15.jpg|width=400px]] | Uploading the first bitstream (Tested on Windows)
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-16.png|width=400px]] | Detecting the board in Gnu/Linux Ubuntu 15.10 ([Bigger image](https://raw.githubusercontent.com/bqlabs/icezum/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-16.png))
-| [[|width=400px]] | 
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17.png|width=400px]] | Uploading the first bitstream from Linux ([Bigger image](https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17.png))
+
+
 | [[|width=400px]] | 
 | [[|width=400px]] | 
 
