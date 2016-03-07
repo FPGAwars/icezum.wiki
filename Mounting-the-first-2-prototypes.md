@@ -33,9 +33,13 @@
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-16.png|width=400px]] | Detecting the board in Gnu/Linux Ubuntu 15.10 ([Bigger image](https://raw.githubusercontent.com/bqlabs/icezum/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-16.png))
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17.png|width=400px]] | Uploading the first bitstream from Linux ([Bigger image](https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17.png))
 
+## Final soldering
 
-| [[|width=400px]] | 
-| [[|width=400px]] | 
+| Picture  | Description 
+|----------|------------
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-18.jpg|width=400px]] | Soldering the connectors
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=400px]] | The board is finished! :-)
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-2.jpg|width=400px]] | It is beautiful, isn't it?
 
 
 
