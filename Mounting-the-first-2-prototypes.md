@@ -33,7 +33,7 @@
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-16.png|width=400px]] | Detecting the board in Gnu/Linux Ubuntu 15.10 ([Bigger image](https://raw.githubusercontent.com/bqlabs/icezum/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-16.png))
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17.png|width=400px]] | Uploading the first bitstream from Linux ([Bigger image](https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17.png))
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-1.jpg|width=400px]] | Uploading the first bitstream from Linux (2) ([Bigger image](https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-1.jpg))
-| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-2.jpg|width=400px]] | Turning all the leds on from icestudio app ([Bigger image](https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-2.jpg))
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-2.jpg|width=400px]] | Turning all the leds on from [Icestudio](https://github.com/bqlabs/icestudio) app ([Bigger image](https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-2.jpg))
 
 ## Final soldering
 
