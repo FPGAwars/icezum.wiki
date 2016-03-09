@@ -43,5 +43,12 @@
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=400px]] | The board is finished! :-)
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-2.jpg|width=400px]] | It is beautiful, isn't it?
 
+## Now the fun begins :-)
 
+| Picture  | Description 
+|----------|------------
+| [[|width=400px]] | 
+| [[|width=400px]] | 
+| [[|width=400px]] | 
+| [[|width=400px]] | 
 
