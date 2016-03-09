@@ -50,6 +50,6 @@
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-1.jpg|width=400px]] | Testing external sensors and actuators: servos, leds, pushbuttons, buzzers...
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-2.png|width=400px]] | Testing the buzzer: **Playing the imperial march!** ([VIDEO](https://www.youtube.com/watch?v=bUcx40qEDa8)) 
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-3.jpg|width=400px]] | Testing a servo: ([VIDEO](https://www.youtube.com/watch?v=jl3YkZW0auc))
-| [[|width=400px]] | 
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-4.jpg|width=400px]] | Testing an infrared sensor (IR): ([VIDEO](https://www.youtube.com/watch?v=2n8cxCQ_c8o))
 | [[|width=400px]] | 
 
