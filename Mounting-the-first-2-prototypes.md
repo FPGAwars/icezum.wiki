@@ -47,7 +47,7 @@
 
 | Picture  | Description 
 |----------|------------
-| [[|width=400px]] | 
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-1.jpg|width=400px]] | Testing external sensors and actuators: servos, leds, pushbuttons, buzzers...
 | [[|width=400px]] | 
 | [[|width=400px]] | 
 | [[|width=400px]] | 
