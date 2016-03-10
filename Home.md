@@ -48,6 +48,7 @@ Examples of use of the IceZUM Alhambra board. All of them are hardware: there is
 | Image      |  Description
 |------------|--------------
 | [![Click to see the youtube video](http://img.youtube.com/vi/bUcx40qEDa8/0.jpg)](https://www.youtube.com/watch?v=bUcx40qEDa8) | Playing the imperial march :-) ([VIDEO](https://www.youtube.com/watch?v=bUcx40qEDa8))
+| [![Click to see the youtube video](http://img.youtube.com/vi/jl3YkZW0auc/0.jpg)](https://www.youtube.com/watch?v=jl3YkZW0auc) | Opening and closing a 3D printer gripper with a pushbutton ([VIDEO](https://www.youtube.com/watch?v=jl3YkZW0auc))
 
 ## Pinout
 TODO
