@@ -75,6 +75,12 @@ They are gone. For teaching digital electronics and learning with small projects
 * **I know nothing about HDL languages. Is there any software I can use for uploading hardware into the board?**  
 Yes. We are working on the [Icestudio tool](https://github.com/bqlabs/icestudio). It is an opensource multiplatform tool (releases under the GPL license). Currently is very limited but we are improving it so that people can learn the basis of digital design. And the community can modify it.
 
+* **I want to develop some cores, but using HDL languages. Is it possible?**  Of course. You can directly write your programs in Verilog and use the Icestorm toolchain for synthesizing and uploading the hardware. If you are not a beginner, you can choose the tools you want
+
+** *I know VHDL language and do not want to use Verilog*  
+Currently, the Icestorm toolchain only supports verilog. But as these is an opensource project, we are sure that the community will support it in the future
+
+
 ## News
 
 * **2016/03/08**: The first 5 prototypes are ready! :-)
