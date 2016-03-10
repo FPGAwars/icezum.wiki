@@ -41,6 +41,9 @@ TODO
 ## Design source files
 All the **design files** are locate in the [github repo](https://github.com/bqlabs/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version has been designed with Altium, but it will be migrated to KICAD in the future
 
+## FAQs
+
+
 ## News
 
 * **2016/03/08**: The first 5 prototypes are ready! :-)
