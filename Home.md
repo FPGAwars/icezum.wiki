@@ -43,7 +43,7 @@ All the **design files** are locate in the [github repo](https://github.com/bqla
 
 ## News
 
-* **2016/03/07**: First bitstream downloaded into de IceZUM Alhambra from Linux. Using platformio-fpga
+* **2016/03/07**: First bitstream downloaded into de IceZUM Alhambra from GNU/Linux Ubuntu 15.10. Using [platformio-fpga](https://github.com/bqlabs/Platformio-FPGA) and the [Icestorm toolchain](http://www.clifford.at/icestorm/)
 
 [[https://raw.githubusercontent.com/bqlabs/icezum/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-1.jpg|width=300px]]
 
