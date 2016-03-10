@@ -43,7 +43,9 @@ OpenFPGA development made easy
 
 ## Videos
 
-[![Click to see the youtube video](http://img.youtube.com/vi/bUcx40qEDa8/0.jpg)](https://www.youtube.com/watch?v=bUcx40qEDa8)
+| Image      |  Description
+|------------|--------------
+| [![Click to see the youtube video](http://img.youtube.com/vi/bUcx40qEDa8/0.jpg)](https://www.youtube.com/watch?v=bUcx40qEDa8) | Playing the imperial march :-)
 
 ## Pinout
 TODO
