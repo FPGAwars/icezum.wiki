@@ -28,6 +28,11 @@ OpenFPGA development made easy
 * 2 general purpose pushbuttons
 * 4 analogue inputs though I2C bus
 
+## Introduction
+TODO
+
+This board is about exploring the opensource side of the FPGAs. We know that there are more powerful FPGAs. We know that the are very very very amazing software tools that can do a lot of stuff... but they are not opensource. So, if you like the freedom too, this board is for you
+
 ## Pictures
 | Image      |  Description
 |------------|--------------
@@ -82,6 +87,9 @@ Currently, the Icestorm toolchain only supports verilog. But as these is an open
 
 * **But for learning and making simple circuits is better to use an CPLD. Why using an FPGA?**  
 Because we do not know of any CPLD with an fully opensource toolchain. For educational purposes, we think that the software should be opensource
+
+* **Why should I prefer the IceZUM board instead of [Papilio](http://papilio.cc/), that is much more powerful?**
+Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensource tools** for generating the bitstreams. You need the propietary tools from Xilinx. IceZUM board is about freedom
 
 ## News
 
