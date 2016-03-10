@@ -31,8 +31,9 @@ OpenFPGA development made easy
 ## Pictures
 | Image      |  Description
 |------------|--------------
-| [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png|width=400px]] | [Top view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png)
-| [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png|width=400px]] | [Bottom view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png)
+| [[https://github.com/bqlabs/icezum/raw/master/doc/IceZUM-rev1-1607-img4.jpg|width=400px]] | Render [3D view](https://github.com/bqlabs/icezum/raw/master/doc/IceZUM-rev1-1607-img4.jpg)
+| [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png|width=400px]] | Render [Top view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png)
+| [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png|width=400px]] | Render [Bottom view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png)
 
 ## Pinout
 TODO
