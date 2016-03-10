@@ -66,6 +66,15 @@ Absolutely. This board is intended for people that never has designed a digital 
 * **Why are you using Lattice ICE40 FPGA instead of the very well known ones from Xilinx or Altera?**  
 Because the ICE40 family from Lattice is (currently) **the only one that has a fully opensource toolchain**. Have a look at the [Icestorm project](http://www.clifford.at/icestorm/) by **Clifford Wolf**. We really believe that this project is going to change everything. This is like the gcc toolchain for the hardware world 
 
+* **Why are you using the horrible arduino pinout?**  
+Just for reusing some already made shields. This board is about learning, not creating a new "standard". There are hundreds of already working arduino shields. Why not reusing them? Designing hardware for using these shields would be fun. In addition, the IceZUM Alhambra has three-pin connectors to attach directly servos or sensors easily, without having to plug shields.
+
+* **Where are the rest of the FPGA I/O pins?**  
+They are gone. For teaching digital electronics and learning with small projects we think that 20 I/O pins are more than enough
+
+* **I know nothing about HDL languages. Is there any software I can use for uploading hardware into the board?**  
+Yes. We are working on the [Icestudio tool](https://github.com/bqlabs/icestudio). It is an opensource multiplatform tool (releases under the GPL license). Currently is very limited but we are improving it so that people can learn the basis of digital design. And the community can modify it.
+
 ## News
 
 * **2016/03/08**: The first 5 prototypes are ready! :-)
