@@ -41,6 +41,9 @@ OpenFPGA development made easy
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png|width=400px]] | Render [Bottom view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png)
 | [[|width=400px]]
 
+## Videos
+
+
 
 ## Pinout
 TODO
