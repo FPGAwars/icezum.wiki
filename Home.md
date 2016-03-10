@@ -39,7 +39,6 @@ OpenFPGA development made easy
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png|width=400px]] | Render [3D view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png)
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png|width=400px]] | Render [Top view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png)
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png|width=400px]] | Render [Bottom view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png)
-| [[|width=400px]]
 
 ## Videos
 
@@ -49,6 +48,7 @@ Examples of use of the IceZUM Alhambra board. All of them are hardware: there is
 |------------|--------------
 | [![Click to see the youtube video](http://img.youtube.com/vi/bUcx40qEDa8/0.jpg)](https://www.youtube.com/watch?v=bUcx40qEDa8) | Playing the imperial march :-) ([VIDEO](https://www.youtube.com/watch?v=bUcx40qEDa8))
 | [![Click to see the youtube video](http://img.youtube.com/vi/jl3YkZW0auc/0.jpg)](https://www.youtube.com/watch?v=jl3YkZW0auc) | Opening and closing a 3D printer gripper with a pushbutton ([VIDEO](https://www.youtube.com/watch?v=jl3YkZW0auc))
+| [![Click to see the youtube video](http://img.youtube.com/vi/2n8cxCQ_c8o/0.jpg)](https://www.youtube.com/watch?v=2n8cxCQ_c8o) |  ([VIDEO](https://www.youtube.com/watch?v=2n8cxCQ_c8o))
 
 ## Pinout
 TODO
