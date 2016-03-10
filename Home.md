@@ -34,6 +34,7 @@ OpenFPGA development made easy
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=400px]] | First prototype built
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-2.jpg|width=400px]] | First prototype
 | [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-1.jpg|width=400px]] | Easy connection of sensors/actuators. Example: a servo, a led, a pushbutton and a buzzer
+| [[https://github.com/bqlabs/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-3.jpg|width=400px]] | Connecting a 3D printed servo gripper
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png|width=400px]] | Render [3D view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png)
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png|width=400px]] | Render [Top view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png)
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png|width=400px]] | Render [Bottom view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png)
