@@ -43,7 +43,7 @@ OpenFPGA development made easy
 
 ## Videos
 
-Examples of use of the IceZUM Alhambra board. All of them are hardware: there is no cpu, no software, no libraries, just plain hardware on the FPGA :-)
+Examples of use of the IceZUM Alhambra board. All of them are hardware: there is no cpu, no software, no libraries, just **plain hardware on the FPGA** :-)
 
 | Image      |  Description
 |------------|--------------
