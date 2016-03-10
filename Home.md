@@ -31,7 +31,7 @@ OpenFPGA development made easy
 ## Pictures
 | Image      |  Description
 |------------|--------------
-| [[|width=400px]] | Render [3D view]()
+| [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png|width=400px]] | Render [3D view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png)
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png|width=400px]] | Render [Top view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png)
 | [[https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png|width=400px]] | Render [Bottom view](https://github.com/bqlabs/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png)
 
