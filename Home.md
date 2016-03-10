@@ -80,6 +80,8 @@ Yes. We are working on the [Icestudio tool](https://github.com/bqlabs/icestudio)
 * **I know VHDL language and do not want to use Verilog**  
 Currently, the Icestorm toolchain only supports verilog. But as these is an opensource project, we are sure that the community will support it in the future
 
+* **But for learning and making simple circuits is better to use an CPLD. Why using an FPGA?**  
+Because we do not know of any CPLD with an fully opensource toolchain. For educational purposes, we think that the software should be opensource
 
 ## News
 
