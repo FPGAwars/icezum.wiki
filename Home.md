@@ -77,7 +77,7 @@ Yes. We are working on the [Icestudio tool](https://github.com/bqlabs/icestudio)
 
 * **I want to develop some cores, but using HDL languages. Is it possible?**  Of course. You can directly write your programs in Verilog and use the Icestorm toolchain for synthesizing and uploading the hardware. If you are not a beginner, you can choose the tools you want
 
-** *I know VHDL language and do not want to use Verilog*  
+* **I know VHDL language and do not want to use Verilog*  
 Currently, the Icestorm toolchain only supports verilog. But as these is an opensource project, we are sure that the community will support it in the future
 
 
