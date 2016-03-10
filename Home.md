@@ -60,6 +60,10 @@ All the **design files** are locate in the [github repo](https://github.com/bqla
 
 ## FAQs
 
+* **I am new to FPGAs. Is this board ok for me?**
+Absolutely. This board is intended for people that never has designed a digital circuit and want to learn the basics. Learn how to create simple combinational circuits for controlling robots. Learn how the counters, pwm units, uarts and other devices works, using easy to plug sensors and actuators. Learn to think in a "hardware way" instead of software way. Synthesize your own small processors. This board is about learning digital electronics easily
+
+* **Why are you using Lattice ICE40 FPGA instead of the very well known ones from Xilinx or Altera?**  Because the ICE40 family from Lattice is (currently) **the only one that has a fully opensource toolchain**. Have a look at the [Icestorm project](http://www.clifford.at/icestorm/) by **Clifford Wolf**. We really believe that this project is going to change everything. This is like the gcc toolchain for the hardware world 
 
 ## News
 
