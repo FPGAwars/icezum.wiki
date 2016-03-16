@@ -29,9 +29,8 @@ OpenFPGA development made easy
 * 4 analogue inputs though I2C bus
 
 ## Introduction
-TODO
 
-This board is about exploring the opensource side of the FPGAs. We know that there are more powerful FPGAs. We know that the are very very very amazing software tools that can do a lot of stuff... but they are not opensource. So, if you like the freedom too, this board is for you
+This board is about **exploring the opensource side of the FPGAs**. We know that there are more powerful FPGAs. We know that the are very very very amazing software tools that can do a lot of stuff... but they are not opensource. So, if you like the freedom too, this board is for you
 
 ## Pictures
 | Image      |  Description
