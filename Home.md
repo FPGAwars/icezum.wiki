@@ -54,6 +54,7 @@ Examples of use of the IceZUM Alhambra board. All of them are hardware: there is
 | [![Click to see the youtube video](http://img.youtube.com/vi/jl3YkZW0auc/0.jpg)](https://www.youtube.com/watch?v=jl3YkZW0auc) | Opening and closing a 3D printer gripper with a pushbutton ([VIDEO](https://www.youtube.com/watch?v=jl3YkZW0auc))
 | [![Click to see the youtube video](http://img.youtube.com/vi/2n8cxCQ_c8o/0.jpg)](https://www.youtube.com/watch?v=2n8cxCQ_c8o) | Testing an IR sensor ([VIDEO](https://www.youtube.com/watch?v=2n8cxCQ_c8o))
 | [![Click to see the youtube video](http://img.youtube.com/vi/WqHZbmAPIW4/0.jpg)](https://www.youtube.com/watch?v=WqHZbmAPIW4) | A 3D-printed robot following a black path ([VIDEO](https://www.youtube.com/watch?v=WqHZbmAPIW4))
+| [![Click to see the youtube video](http://img.youtube.com/vi/6I5Z70eewrg/0.jpg)](https://www.youtube.com/watch?v=6I5Z70eewrg) | Locomotion of a 3D-printed caterpillar-like robot ([VIDEO](https://www.youtube.com/watch?v=6I5Z70eewrg))
 
 
 ## Pinout
