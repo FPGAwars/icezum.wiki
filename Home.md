@@ -98,6 +98,8 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 ## News
 
 * **2016/05/04**: **Alberto Piganti** [has made a wonderful pinout](http://www.pighixxx.com/test/portfolio-items/icezum/) ¡Thanks!
+[[https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png|width=300px]]
+
 
 * **2016/03/08**: The first 5 prototypes are ready! :-)
 
