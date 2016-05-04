@@ -57,10 +57,9 @@ Examples of use of the IceZUM Alhambra board. All of them are hardware: there is
 | [![Click to see the youtube video](http://img.youtube.com/vi/6I5Z70eewrg/0.jpg)](https://www.youtube.com/watch?v=6I5Z70eewrg) | Locomotion of a 3D-printed caterpillar-like robot ([VIDEO](https://www.youtube.com/watch?v=6I5Z70eewrg))
 | [![Click to see the youtube video](http://img.youtube.com/vi/gyDDh6DRrR0/0.jpg)](https://www.youtube.com/watch?v=gyDDh6DRrR0&index=8&list=PLmnz0JqIMEzX_SxjqFGRcvNZhgstKXkij) | Verilog-to-Bitstream Flow for iCE40 FPGAs in an ubuntu phone ([VIDEO](https://www.youtube.com/watch?v=gyDDh6DRrR0&index=8&list=PLmnz0JqIMEzX_SxjqFGRcvNZhgstKXkij))
 
-
-
 ## Pinout
-TODO
+
+* **Pinout**: ([on-line](http://www.pighixxx.com/test/portfolio-items/icezum/))([PDF](https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.pdf))
 
 ## Design source files
 All the **design files** are locate in the [github repo](https://github.com/FPGAwars/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version has been designed with Altium, but it will be migrated to KICAD in the future
