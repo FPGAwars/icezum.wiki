@@ -59,9 +59,10 @@ Examples of use of the IceZUM Alhambra board. All of them are hardware: there is
 
 ## Pinout
 
+* **Pinout**: ([on-line](http://www.pighixxx.com/test/portfolio-items/icezum/))([PDF](https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.pdf))
+
 ![](https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png)
 
-* **Pinout**: ([on-line](http://www.pighixxx.com/test/portfolio-items/icezum/))([PDF](https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.pdf))
 
 ## Design source files
 All the **design files** are locate in the [github repo](https://github.com/FPGAwars/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version has been designed with Altium, but it will be migrated to KICAD in the future
