@@ -150,6 +150,7 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 * Design derived from the [zum core board](https://github.com/bq/zum/tree/master/zum-core) by BQ
 * Design derived from the [Icestick](http://www.latticesemi.com/icestick) by Lattice
 * [Icestorm project](http://www.clifford.at/icestorm/), by Clifford Wolf and Mathias Lasser
+* Icezum Pinout, by [Alberto Piganti](http://www.pighixxx.com/test/2016/05/icezum-pinout/)
 
 ## License
 
