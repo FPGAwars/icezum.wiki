@@ -65,9 +65,9 @@ Examples of use of the IceZUM Alhambra board. All of them are hardware: there is
 
 
 ## Design source files
-All the **design files** are locate in the [github repo](https://github.com/FPGAwars/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version (Rev 1.0) has been designed with Altium, but it is being migrated to **Kicad**. 
+All the **design files** are locate in the [github repo](https://github.com/FPGAwars/icezum): schematics, PCB, BOM and GERBER files for manufacturing. This initial version (Rev 1.0) has been designed with Altium, but it is being migrated to Kicad. 
 
-**Update May/30/2016**: The schematics have been fully migrated to kicad ([folder](https://github.com/FPGAwars/icezum/tree/master/src-kicad))
+**Update May/30/2016**: The schematics have been fully migrated to **kicad** ([folder](https://github.com/FPGAwars/icezum/tree/master/src-kicad))
 
 ## FAQs
 
