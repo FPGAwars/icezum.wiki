@@ -101,10 +101,9 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 * **2016/05/30**: ¡Icezum schematic **migrated to Kicad**! ([Folder](https://github.com/FPGAwars/icezum/tree/master/src-kicad))
 
-* **2016/05/18**: Icezum pinout **migrated to SVG**, so that anyone can open / edit / modify it using **inkscape** (only opensource tools) ([Repo folder](https://github.com/FPGAwars/icezum/tree/master/doc/pinout))
-
-[[https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-pinout-screenshot-inkscape.png|width=300px]]  
-[large image](https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-pinout-screenshot-inkscape.png)
+* **2016/05/18**: Icezum pinout **migrated to SVG**, so that anyone can open / edit / modify it using **inkscape** (only opensource tools) ([Repo folder](https://github.com/FPGAwars/icezum/tree/master/doc/pinout))  
+  [[https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-pinout-screenshot-inkscape.png|width=300px]]  
+  ([large image](https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-pinout-screenshot-inkscape.png))
 
 * **2016/05/04**: **Alberto Piganti** [has made a wonderful pinout](http://www.pighixxx.com/test/portfolio-items/icezum/) ¡Thanks!
 [[https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png|width=300px]]
