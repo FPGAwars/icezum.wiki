@@ -99,6 +99,8 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 ## News
 
+* **2016/05/18**: Obijuan has migrated the **icezum pinout to SVG**, so that anyone can open / edit / modify it using inkscape (only opensource tools) ([Repo folder](https://github.com/FPGAwars/icezum/tree/master/doc/pinout)).
+
 * **2016/05/04**: **Alberto Piganti** [has made a wonderful pinout](http://www.pighixxx.com/test/portfolio-items/icezum/) ¡Thanks!
 [[https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png|width=300px]]
 
