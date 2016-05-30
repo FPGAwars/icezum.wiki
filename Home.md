@@ -101,43 +101,37 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 * **2016/05/30**: ¡Icezum schematic **migrated to Kicad**! ([Folder](https://github.com/FPGAwars/icezum/tree/master/src-kicad))
   [[https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-schematic-kicad-screenshot.png|width=300px]]  
-  ([large image](https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-schematic-kicad-screenshot.png))
+  ([Large image](https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-schematic-kicad-screenshot.png))
 
 * **2016/05/18**: Icezum pinout **migrated to SVG**, so that anyone can open / edit / modify it using **inkscape** (only opensource tools) ([Repo folder](https://github.com/FPGAwars/icezum/tree/master/doc/pinout))  
   [[https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-pinout-screenshot-inkscape.png|width=300px]]  
-  ([large image](https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-pinout-screenshot-inkscape.png))
+  ([Large image](https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-pinout-screenshot-inkscape.png))
 
 * **2016/05/04**: **Alberto Piganti** [has made a wonderful pinout](http://www.pighixxx.com/test/portfolio-items/icezum/) ¡Thanks!
-[[https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png|width=300px]]
+  [[https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png|width=300px]]
+  ([Large image])(https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png)
 
+* **2016/03/08**: The first 5 prototypes are ready! :-)  
+  [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=300px]]
+  ([Large image])(https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg)
 
-* **2016/03/08**: The first 5 prototypes are ready! :-)
+* **2016/03/07**: First bitstream downloaded into the IceZUM Alhambra from GNU/Linux Ubuntu 15.10. Using [platformio-fpga](https://github.com/FPGAwars/Platformio-FPGA) and the [Icestorm toolchain](http://www.clifford.at/icestorm/)  
+  [[https://raw.githubusercontent.com/FPGAwars/icezum/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-1.jpg|width=300px]]
 
-[[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=300px]]
+* **2016/03/05**: First bitstream downloaded into the IceZUM Alhambra! The test has been done with the iceprog cross-compiled for windows  
+  [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-15.jpg|width=300px]]
 
+* **2016/03/04**: [Soldering and initial tests](https://github.com/FPGAwars/icezum/wiki/Mounting-the-first-2-prototypes)  
+  [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-12.jpg|width=300px]]
 
-* **2016/03/07**: First bitstream downloaded into the IceZUM Alhambra from GNU/Linux Ubuntu 15.10. Using [platformio-fpga](https://github.com/FPGAwars/Platformio-FPGA) and the [Icestorm toolchain](http://www.clifford.at/icestorm/)
-
-[[https://raw.githubusercontent.com/FPGAwars/icezum/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-1.jpg|width=300px]]
-
-* **2016/03/05**: First bitstream downloaded into the IceZUM Alhambra! The test has been done with the iceprog cross-compiled for windows
-
-[[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-15.jpg|width=300px]]
-
-* **2016/03/04**: [Soldering and initial tests](https://github.com/FPGAwars/icezum/wiki/Mounting-the-first-2-prototypes)
-
-[[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-12.jpg|width=300px]]
-
-* **2016/03/03**: ¡The first PCBs have arrived! :-) ([Image](https://github.com/FPGAwars/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg))
-
-[[https://github.com/FPGAwars/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg|width=300px]]
+* **2016/03/03**: ¡The first PCBs have arrived! :-) ([Image](https://github.com/FPGAwars/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg))  
+  [[https://github.com/FPGAwars/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg|width=300px]]
 
 * **2016/02/28**: This flavour of icezum will be called **Icezum Alhambra**. The name was suggested by **Sebastián Gallardo** in [this post in the FPGA-war spanish google group](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/f1W0Vtt5NdE/LEDRSXudGwAJ). The Author (Eladio Delagado) is from a small town in **Granada**, called [Pinos del Valle](https://es.wikipedia.org/wiki/Pinos_del_Valle)
 * **2016/02/27**: The **PCBs** have been already **manufactured** by pcbway and they are sending them. The **estimated delivery date** is **March 03 2016**. Can't wait to have then in our hands!
 
 * **2016/02/22**: Components from Farnell has arrived!  
-  
-[[https://github.com/FPGAwars/icezum/raw/master/wiki/icezum-rev1-1607-components-3.jpg|width=200px]]
+  [[https://github.com/FPGAwars/icezum/raw/master/wiki/icezum-rev1-1607-components-3.jpg|width=200px]]
 
 * **2016/02/19**: Initial components for mounting the prototypes has arrived! :-)
 
