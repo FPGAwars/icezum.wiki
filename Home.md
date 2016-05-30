@@ -155,10 +155,11 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 * Design derived from the [Icestick](http://www.latticesemi.com/icestick) by Lattice
 * [Icestorm project](http://www.clifford.at/icestorm/), by Clifford Wolf and Mathias Lasser
 * Icezum Pinout, by [Alberto Piganti](http://www.pighixxx.com/test/2016/05/icezum-pinout/)
+* BQ. Thanks for funding this project from 2015-12-2016 to 2016-04-14
 
 ## License
 
-![](https://github.com/Obijuan/toolchain-icestorm/raw/master/doc/bq-logo-cc-sa-small-150px.png)
+![](https://github.com/FPGAwars/icezum/raw/master/doc/images/attribution-share-alike-creative-commons-license.png)
 
 Licensed under [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
