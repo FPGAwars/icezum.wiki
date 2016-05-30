@@ -2,7 +2,7 @@
 
 # ICEZUM Alhambra board
 
-![](https://github.com/FPGAwars/icezum/raw/master/doc/IceZUM-rev1-1607-img4.jpg)
+![](https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-rev1-1607-img4.png)
 
 OpenFPGA development made easy
 
