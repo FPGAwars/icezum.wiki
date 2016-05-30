@@ -109,11 +109,11 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 * **2016/05/04**: **Alberto Piganti** [has made a wonderful pinout](http://www.pighixxx.com/test/portfolio-items/icezum/) ¡Thanks!
   [[https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png|width=300px]]  
-  ([Large image])(https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png)
+  ([Large image](https://github.com/FPGAwars/icezum/raw/master/doc/iCEZUMpinout.png)=
 
 * **2016/03/08**: The first 5 prototypes are ready! :-)  
   [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=300px]]  
-  ([Large image])(https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg)
+  ([Large image](https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg))
 
 * **2016/03/07**: First bitstream downloaded into the IceZUM Alhambra from GNU/Linux Ubuntu 15.10. Using [platformio-fpga](https://github.com/FPGAwars/Platformio-FPGA) and the [Icestorm toolchain](http://www.clifford.at/icestorm/)  
   [[https://raw.githubusercontent.com/FPGAwars/icezum/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-1.jpg|width=300px]]
