@@ -99,7 +99,7 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 ## News
 
-* **2016/05/30**: ¡Icezum schematic **migrated to Kicad**! ([Folder](https://github.com/FPGAwars/icezum/tree/master/src-kicad))
+* **2016/05/30**: Icezum schematic **migrated to Kicad**! ([Folder](https://github.com/FPGAwars/icezum/tree/master/src-kicad))
   [[https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-schematic-kicad-screenshot.png|width=300px]]  
   ([Large image](https://github.com/FPGAwars/icezum/raw/master/doc/images/icezum-schematic-kicad-screenshot.png))
 
