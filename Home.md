@@ -157,7 +157,7 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 * Icezum Pinout, by [Alberto Piganti](http://www.pighixxx.com/test/2016/05/icezum-pinout/)
 * BQ. Thanks for funding this project from 2015-12-20 to 2016-04-14
 * [Jairo Zerberos](https://github.com/zerberros). Migration of the FT2232H schematic symbol from altium to kicad. Thanks!
-* [altium2kicad](https://github.com/thesourcerer8/altium2kicad]) Tool used for the migration from Altium to Kicad. Many thanks to the developers!
+* [altium2kicad](https://github.com/thesourcerer8/altium2kicad]). Tool used for the migration from Altium to Kicad. Many thanks to the developers!
 
 ## License
 
