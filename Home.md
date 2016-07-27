@@ -168,7 +168,7 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 ## License
 
-![](https://github.com/FPGAwars/icezum/raw/master/doc/images/attribution-share-alike-creative-commons-license.png)
+![](https://github.com/FPGAwars/icezum/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
 
 Licensed under [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
