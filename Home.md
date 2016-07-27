@@ -71,9 +71,9 @@ All the **design files** are locate in the [github repo](https://github.com/FPGA
 
 ## Footprints and 3D models
 
-| 3D component |  Footprint image |  Footprint name  |  step  | Freecad  | Description
-|--------------|------------------|------------------|--------|----------|-------------
-|  todo        | todo             |  C_0402          |  todo  | todo     | SMD capacitor
+| 3D component |  Footprint image |   Step  | Freecad  | Description
+|--------------|------------------|---------|----------|-------------
+|  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/C_0402-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/C_0402-footprint.png|width=200px]]            [C_0402.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/C_0402.step)  | [C_0402.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/capacitors/smd/C_0402.fcstd) | SMD capacitor
 
 ## FAQs
 
