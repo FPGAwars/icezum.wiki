@@ -143,7 +143,9 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 * **2016/02/18**: PCB Initial version (rev 1.0-1607) is sent for manufactoring. 5 units for testing. Manufacturer: [pcbway](http://www.pcbway.com/)
 
-## Author
+## Authors
+* **V1.0**: Eladio Delgado Mingorance. Sponsored by [BQ](https://www.bq.com/es/)
+* **V1.0K**: Migrated to Kicad by Juan González (Obijuan). 3D models designed with FreeCAD. Everything is generated using only opensource tools (schematics, pcb, 3D models, pinout, BOM...). This version belongs to our T**echnological Heritage**
 
 * **Eladio Delgado Mingorance**, from Pinos del Valle, Granada, Spain
 
