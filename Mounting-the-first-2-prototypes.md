@@ -6,21 +6,21 @@
 |----------|------------
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-1.jpg|width=400px]] | All the components classified
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-2.jpg|width=400px]] | Small components are in color boxes
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-3.jpg|width=400px]] | Map for knowing where to place each component
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-3.jpg|width=400px]] | Map for knowing where to place each component
 
 
 ## Placing the smd components
 
 | Picture  | Description 
 |----------|------------
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-5.jpg|width=400px]] | Applying the solder paste
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-4.jpg|width=400px]] | Solder paste placed!
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-6.jpg|width=400px]] | Placing the capacitors (78)
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-7.jpg|width=400px]] | All the capacitor placed!
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-8.jpg|width=400px]] | Placing the 0402s...
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-9.jpg|width=400px]] | Placing the 0402s...
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-10.jpg|width=400px]] | All the smd components placed...
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-11.jpg|width=400px]] | After soldering in the oven...
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-5.jpg|width=400px]] | Applying the solder paste
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-4.jpg|width=400px]] | Solder paste placed!
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-6.jpg|width=400px]] | Placing the capacitors (78)
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-7.jpg|width=400px]] | All the capacitor placed!
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-8.jpg|width=400px]] | Placing the 0402s...
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-9.jpg|width=400px]] | Placing the 0402s...
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-10.jpg|width=400px]] | All the smd components placed...
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-11.jpg|width=400px]] | After soldering in the oven...
 
 ## Initial tests
 
