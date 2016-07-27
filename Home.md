@@ -1,4 +1,4 @@
-![](https://github.com/FPGAwars/icezum/raw/master/doc/Alhambra_in_the_evening-wikipedia-public-domain.jpg)
+![](https://github.com/FPGAwars/icezum/raw/master/wiki/Alhambra_in_the_evening-wikipedia-public-domain.jpg)
 
 # ICEZUM Alhambra board
 
