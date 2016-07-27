@@ -69,6 +69,12 @@ All the **design files** are locate in the [github repo](https://github.com/FPGA
 
 **Update May/30/2016**: The schematics have been fully migrated to **kicad** ([folder](https://github.com/FPGAwars/icezum/tree/master/src-kicad))
 
+## Footprints and 3D models
+
+| 3D component |  Footprint image |  Footprint name  |  step  | Freecad  | Description
+|--------------|------------------|------------------|--------|----------|-------------
+
+
 ## FAQs
 
 * **I am new to FPGAs. Is this board ok for me?**  
