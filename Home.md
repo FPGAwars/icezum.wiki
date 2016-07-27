@@ -1,4 +1,4 @@
-![](https://github.com/FPGAwars/icezum/raw/master/wiki/AlhambraFestivales-curdiales.jpeg)
+![](https://github.com/FPGAwars/icezum/raw/master/wiki/AlhambraFestivales-curdiales.png)
 
 # ICEZUM Alhambra board
 
