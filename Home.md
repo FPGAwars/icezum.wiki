@@ -73,7 +73,7 @@ All the **design files** are locate in the [github repo](https://github.com/FPGA
 
 | 3D component |  Footprint image |  Footprint name  |  step  | Freecad  | Description
 |--------------|------------------|------------------|--------|----------|-------------
-
+|  todo        | todo             |  C_0402          |  todo  | todo     | SMD capacitor
 
 ## FAQs
 
