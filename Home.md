@@ -76,7 +76,7 @@ All the 3D models have been designed using the opensource tool [Freecad](http://
 | 3D component |  Footprint |   Step  | Freecad  | Description
 |--------------|------------|---------|----------|-------------
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/C_0402-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/C_0402-footprint.png|width=200px]] |        [C_0402.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/C_0402.step)  | [C_0402.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/capacitors/smd/C_0402.fcstd) | SMD capacitor
-| [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/C_0603-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/C_0603-footprint.png|width=200px]] |  [C_0603.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/C_0603.step)  | [C_0603.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/capacitors/smd/C_0603.fcstd) | 
+| [[https://github.com/FPGAwars/icezum/raw/69fdcb15a7aceb848f183d0d624d8274737c5b4b/wiki/V1.0K/3D-components/C_0603-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/C_0603-footprint.png|width=200px]] |  [C_0603.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/C_0603.step)  | [C_0603.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/capacitors/smd/C_0603.fcstd) | 
 
 ## FAQs
 
