@@ -35,11 +35,11 @@ This board is about **exploring the opensource side of the FPGAs**. We know that
 ## Pictures
 | Image      |  Description
 |------------|--------------
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=400px]] | First prototype built
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-2.jpg|width=400px]] | First prototype
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-1.jpg|width=400px]] | Easy connection of sensors/actuators. Example: a servo, a led, a pushbutton and a buzzer
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-3.jpg|width=400px]] | Connecting a 3D printed servo gripper
-| [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-5.jpg|width=400px]] | IceZUM Alhambra controlling a path follower robot
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=400px]] | First prototype built
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-2.jpg|width=400px]] | First prototype
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-1.jpg|width=400px]] | Easy connection of sensors/actuators. Example: a servo, a led, a pushbutton and a buzzer
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-3.jpg|width=400px]] | Connecting a 3D printed servo gripper
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/Icezum-alhambra-test-5.jpg|width=400px]] | IceZUM Alhambra controlling a path follower robot
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png|width=400px]] | Render [3D view](https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-rev1-1607-img1-peq.png)
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png|width=400px]] | Render [Top view](https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-rev1-1607-img2-peq.png)
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png|width=400px]] | Render [Bottom view](https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-rev1-1607-img3.png)
@@ -112,17 +112,17 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
   ([Large image](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/icezum-pinout.png))
 
 * **2016/03/08**: The first 5 prototypes are ready! :-)  
-  [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=300px]]  
-  ([Large image](https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg))
+  [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg|width=300px]]  
+  ([Large image](https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-1.jpg))
 
 * **2016/03/07**: First bitstream downloaded into the IceZUM Alhambra from GNU/Linux Ubuntu 15.10. Using [platformio-fpga](https://github.com/FPGAwars/Platformio-FPGA) and the [Icestorm toolchain](http://www.clifford.at/icestorm/)  
-  [[https://raw.githubusercontent.com/FPGAwars/icezum/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-1.jpg|width=300px]]
+  [[https://raw.githubusercontent.com/FPGAwars/icezum/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-17-1.jpg|width=300px]]
 
 * **2016/03/05**: First bitstream downloaded into the IceZUM Alhambra! The test has been done with the iceprog cross-compiled for windows  
-  [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-15.jpg|width=300px]]
+  [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-15.jpg|width=300px]]
 
 * **2016/03/04**: [Soldering and initial tests](https://github.com/FPGAwars/icezum/wiki/Mounting-the-first-2-prototypes)  
-  [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-12.jpg|width=300px]]
+  [[https://github.com/FPGAwars/icezum/raw/master/wiki/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-12.jpg|width=300px]]
 
 * **2016/03/03**: ¡The first PCBs have arrived! :-) ([Image](https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-Alhambra-pcb-1.jpg))  
   [[https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-Alhambra-pcb-1.jpg|width=300px]]
