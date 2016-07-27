@@ -124,8 +124,8 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 * **2016/03/04**: [Soldering and initial tests](https://github.com/FPGAwars/icezum/wiki/Mounting-the-first-2-prototypes)  
   [[https://github.com/FPGAwars/icezum/raw/master/doc/2016-03-04-Mounting-first-prototype/icezum-alhambra-mounting-12.jpg|width=300px]]
 
-* **2016/03/03**: ¡The first PCBs have arrived! :-) ([Image](https://github.com/FPGAwars/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg))  
-  [[https://github.com/FPGAwars/icezum/raw/master/doc/Icezum-Alhambra-pcb-1.jpg|width=300px]]
+* **2016/03/03**: ¡The first PCBs have arrived! :-) ([Image](https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-Alhambra-pcb-1.jpg))  
+  [[https://github.com/FPGAwars/icezum/raw/master/wiki/Icezum-Alhambra-pcb-1.jpg|width=300px]]
 
 * **2016/02/28**: This flavour of icezum will be called **Icezum Alhambra**. The name was suggested by **Sebastián Gallardo** in [this post in the FPGA-war spanish google group](https://groups.google.com/d/msg/fpga-wars-explorando-el-lado-libre/f1W0Vtt5NdE/LEDRSXudGwAJ). The Author (Eladio Delagado) is from a small town in **Granada**, called [Pinos del Valle](https://es.wikipedia.org/wiki/Pinos_del_Valle)
 * **2016/02/27**: The **PCBs** have been already **manufactured** by pcbway and they are sending them. The **estimated delivery date** is **March 03 2016**. Can't wait to have then in our hands!
