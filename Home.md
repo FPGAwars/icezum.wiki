@@ -161,6 +161,11 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 * Juan González (Obijuan): V1.0 specifications. Migration to Kicad (V1.0K)
 * [Alhambra festival picture](http://beentheredrawnthat.blogspot.com.es/2016/07/festivales-de-musica-y-danza-alhambra.html), by Cristina Urdiales. Thanks for this beautiful paiting!
 
+## Acknowledges
+* Many thanks to [BQ](https://www.bq.com/es/), for funding the initial prototype V1.0, during the period 2015-12-20 to 2016-04-14. Thanks a lot for increasing our technological heritage by sponsoring openhardware boards.
+
+![](https://github.com/FPGAwars/icezum/raw/master/doc/images/bq-logo.png)
+
 ## License
 
 ![](https://github.com/FPGAwars/icezum/raw/master/doc/images/attribution-share-alike-creative-commons-license.png)
