@@ -100,18 +100,14 @@ All the 3D models have been designed using the opensource tool [Freecad](http://
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | P-Channel MOSFET, 6 pin
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Resistor, SMD
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Array of 4xResistors, SMD
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Micro miniature pushbutton
-Surface Switch
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Micro miniature pushbutton Surface Switch
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | SPDT Switch, Right Angle
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Micro miniature pushbutton
-Surface Switch
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Micro miniature pushbutton Surface Switch
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | iCE40 HX1K Series FPGA
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | NOR Flash Memory, serial
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Dual High Speed USB to Multipurpose
-UART/FIFO IC
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Dual High Speed USB to Multipurpose UART/FIFO IC
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Oscillator, Low-Power CMOS
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | EEPROM, 2K Microwire Compatible
-Serial
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | EEPROM, 2K Microwire Compatible Serial
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Voltage Translator, Hex
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | ADC Converter, 12-Bit, 4-Ch, I2C
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Voltage Level Translator
