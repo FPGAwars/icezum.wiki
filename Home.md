@@ -90,8 +90,9 @@ All the 3D models have been designed using the opensource tool [Freecad](http://
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x10-socket-header-2.54-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x10-socket-header-2.54-footprint.png|width=200px]] |  [1x10-socket-h.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/1x10-socket-header-2.54mm.step)  | [1x10-socket-h.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/headers/1x10-female-pin-header.fcstd) | Connector, 10 pin Socket Header
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x8-socket-header-2.54-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x8-socket-header-2.54-footprint.png|width=200px]] |  [1x8-socket-h.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/1x8-socket-header-2.54mm.step)  | [1x8-socket-h.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/headers/1x8-female-pin-header.fcstd) | 8 pin Socket Header 2.54mm
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x8-pin-header-2.54mm-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x8-pin-header-2.54mm-footprint.png|width=200px]] |  [1x8-pin-header.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/1x8-pin-header-2.54mm.step)  | [1x8-pin-header.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/headers/1x8-male-pin-header.fcstd) | 1x8 pin Header 2.54mm
-
-
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
 
 Work in progress....
 
