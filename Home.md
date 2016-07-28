@@ -112,8 +112,7 @@ All the 3D models have been designed using the opensource tool [Freecad](http://
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/QFN16-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/QFN16-footprint.png|width=200px]] |  [QFN16.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/QFN16.step)  | [QFN16.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/IC/smd/QFN16.fcstd) | ADC Converter, 12-Bit, 4-Ch, I2C
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Voltage Level Translator
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/DFN-3030-8-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/DFN-3030-8-footprint.png|width=200px]] |  [DFN_3030-8.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/DFN_3030-8.step)  | [DFN_3030-8.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/IC/smd/DFN-3030-8.fcstd) | LDO Regulator, 8 pin
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | LDO Regulator, 6 pin
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
+| [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/WSON-6-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/WSON-6-footprint.png|width=200px]] |  [WSON-6.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/WSON-6.step)  | [WSON-6.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/IC/smd/WSON-6.fcstd) | LDO Regulator, 6 pin
 
 ## FAQs
 
