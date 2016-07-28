@@ -90,32 +90,35 @@ All the 3D models have been designed using the opensource tool [Freecad](http://
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x10-socket-header-2.54-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x10-socket-header-2.54-footprint.png|width=200px]] |  [1x10-socket-h.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/1x10-socket-header-2.54mm.step)  | [1x10-socket-h.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/headers/1x10-female-pin-header.fcstd) | Connector, 10 pin Socket Header
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x8-socket-header-2.54-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x8-socket-header-2.54-footprint.png|width=200px]] |  [1x8-socket-h.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/1x8-socket-header-2.54mm.step)  | [1x8-socket-h.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/headers/1x8-female-pin-header.fcstd) | 8 pin Socket Header 2.54mm
 | [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x8-pin-header-2.54mm-3D.png|width=200px]] |  [[https://github.com/FPGAwars/icezum/raw/master/wiki/V1.0K/3D-components/1x8-pin-header-2.54mm-footprint.png|width=200px]] |  [1x8-pin-header.step](https://github.com/FPGAwars/icezum/raw/master/src-kicad/packages3d/1x8-pin-header-2.54mm.step)  | [1x8-pin-header.fcstd](https://github.com/FreeCAD/FreeCAD-library/raw/master/Electrical%20Parts/electronic-components/headers/1x8-male-pin-header.fcstd) | 1x8 pin Header 2.54mm
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Connector, 1x4 pin Header 2.54mm
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Connector, Power, DC Power Jack
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Connector, 8 pin Dual Header 2.54mm
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Connector, Jumper,
+3 pin Male Header 2.54mm
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Inductor SMD
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Inductor SMD
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Inductor SMD
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | P-Channel MOSFET, 6 pin
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Resistor, SMD
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Array of 4xResistors, SMD
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Micro miniature pushbutton
+Surface Switch
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | SPDT Switch, Right Angle
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Micro miniature pushbutton
+Surface Switch
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | iCE40 HX1K Series FPGA
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | NOR Flash Memory, serial
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Dual High Speed USB to Multipurpose
+UART/FIFO IC
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Oscillator, Low-Power CMOS
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | EEPROM, 2K Microwire Compatible
+Serial
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Voltage Translator, Hex
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | ADC Converter, 12-Bit, 4-Ch, I2C
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Voltage Level Translator
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | LDO Regulator, 8 pin
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | LDO Regulator, 6 pin
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | 
-
-Work in progress....
 
 ## FAQs
 
