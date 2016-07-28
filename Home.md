@@ -93,8 +93,7 @@ All the 3D models have been designed using the opensource tool [Freecad](http://
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Connector, 1x4 pin Header 2.54mm
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Connector, Power, DC Power Jack
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Connector, 8 pin Dual Header 2.54mm
-| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Connector, Jumper,
-3 pin Male Header 2.54mm
+| [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Connector, Jumper,3 pin Male Header 2.54mm
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Inductor SMD
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Inductor SMD
 | [[|width=200px]] |  [[|width=200px]] |  [.step]()  | [.fcstd]() | Inductor SMD
