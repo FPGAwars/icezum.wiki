@@ -59,7 +59,7 @@ Examples of use of the IceZUM Alhambra board. All of them are hardware: there is
 
 ## Pinout
 
-* **Pinout**: ([PNG](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/icezum-pinout.png))([SVG](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/Icezum-alhambra-pinout.svg))([PDF]())
+* **Pinout**: ([PNG](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/icezum-pinout.png))([SVG](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/Icezum-alhambra-pinout.svg))([PDF](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/icezum-pinout.pdf))
 
 ![](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/icezum-pinout.png)
 
