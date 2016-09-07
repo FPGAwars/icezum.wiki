@@ -144,6 +144,13 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 ## News
 
+* **2016/07/28**: [Icezum V10K is Released!](https://github.com/FPGAwars/icezum/releases/tag/v1.0k) Technological Heritage Edition. This version belongs to our Technological Heritage. Anyone in the world can study this board, modify it and create derived work. The board has been created from the scratch using **only Opensource tools**:
+  * PCB, esquematics: Migrated to Kicad (4.0.2)
+  * 3D Models: Freecad (0.16)
+  * Pinout: Inkscape (0.91)
+  * BOM: LibreOffice (5.1.4.2) 
+
+
 * **2016/05/30**: Icezum schematic **migrated to Kicad**! ([Folder](https://github.com/FPGAwars/icezum/tree/master/src-kicad))
   [[https://github.com/FPGAwars/icezum/raw/master/wiki/icezum-schematic-kicad-screenshot.png|width=300px]]  
   ([Large image](https://github.com/FPGAwars/icezum/raw/master/wiki/icezum-schematic-kicad-screenshot.png))
