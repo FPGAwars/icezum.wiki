@@ -243,6 +243,7 @@ Icezum Alhambra releases and EDA tools used over time
 ## Authors
 * **V1.0**: Eladio Delgado Mingorance, from Pinos del Valle, Granada, Spain. Sponsored by [BQ](https://www.bq.com/es/)
 * **V1.0K**: Migrated to Kicad by Juan González (Obijuan). 3D models designed with FreeCAD. Everything is generated using only opensource tools (schematics, pcb, 3D models, pinout, BOM...). This version belongs to our T**echnological Heritage**
+* **V1.1**: Eladio Delgado Mingorance, from Pinos del Valle, Granada, Spain
 
 ## Credits
 * [BQ](https://www.bq.com/es/). Thanks for funding this project from 2015-12-20 to 2016-04-14. During this period, the icezum V1.0 was born and 10 prototypes were manufactured.
