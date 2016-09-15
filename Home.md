@@ -141,6 +141,7 @@ Because we do not know of any CPLD with an fully opensource toolchain. For educa
 Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensource tools** for generating the bitstreams. You need the propietary tools from Xilinx. IceZUM board is about freedom
 
 ## News
+* **2016/09/14**: The 10 PCBs from PCBway has arrived to Pinos del valle (Granada)! 
 
 * **2016/09/02**: V1.1-RC1 is ready. It is sent to [pcbway](http://www.pcbway.com/) for manufactoring 10 PCBs for testing
 * **2016/07/28**: [Icezum V10K is Released!](https://github.com/FPGAwars/icezum/releases/tag/v1.0k) Technological Heritage Edition. This version belongs to our Technological Heritage. Anyone in the world can study this board, modify it and create derived work. The board has been created from the scratch using **only Opensource tools**:
