@@ -142,6 +142,9 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 ## News
 * **2016/09/14**: The **10 PCBs** (V1.1-RC1) from PCBway has arrived to Pinos del valle (Granada, Spain)! 
+ [[https://github.com/FPGAwars/icezum/raw/v1.1-altium/wiki/v1.1-RC1/PCB-Icezum-Alhambra-v1.1-RC1-top.jpg|width=300px]]  
+  ([Large image](https://github.com/FPGAwars/icezum/raw/v1.1-altium/wiki/v1.1-RC1/PCB-Icezum-Alhambra-v1.1-RC1-top.jpg))
+  ([More images](https://github.com/FPGAwars/icezum/tree/v1.1-altium/wiki/v1.1-RC1))
 
 * **2016/09/02**: V1.1-RC1 is ready. It is sent to [pcbway](http://www.pcbway.com/) for manufactoring 10 PCBs for testing
 * **2016/07/28**: [Icezum V10K is Released!](https://github.com/FPGAwars/icezum/releases/tag/v1.0k) Technological Heritage Edition. This version belongs to our Technological Heritage. Anyone in the world can study this board, modify it and create derived work. The board has been created from the scratch using **only Opensource tools**:
