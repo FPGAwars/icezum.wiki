@@ -10,7 +10,7 @@ OpenFPGA development made easy
 
 * FPGA development board ([iCE40HX1K-TQ144](https://github.com/Obijuan/open-fpga-verilog-tutorial/raw/master/tutorial/doc/iCE40LPHXFamilyDataSheet.pdf) from lattice)
 * Open hardware
-* Compatible with the [opensource icestorm toolchain](http://www.clifford.at/icestorm/)
+* Compatible with the [opensource icestorm toolchain](http://www.clifford.at/icestorm/), by Clifford Wolf
 * Multiplatform: Linux / Mac / Windows
 * Arduino like board: similar pinout than Arduino one / [BQ zum](https://store.bq.com/es/placa-zum-core).
 * You can Reuse most of available Arduino / Zum shields
