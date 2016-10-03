@@ -141,6 +141,12 @@ Because we do not know of any CPLD with an fully opensource toolchain. For educa
 Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensource tools** for generating the bitstreams. You need the propietary tools from Xilinx. IceZUM board is about freedom
 
 ## News
+
+* **2016/09/22**: Three Icezum Alhambra V1.1-RC1 are hand mounted and tested. They work ok!  
+[[https://github.com/FPGAwars/icezum/raw/v1.1-altium/wiki/v1.1-RC1/PCB-Icezum-Alhambra-v1.1-RC1-Three-prototypes-hand-mounted.jpg|width=300px]]  
+([Large image](https://github.com/FPGAwars/icezum/raw/v1.1-altium/wiki/v1.1-RC1/PCB-Icezum-Alhambra-v1.1-RC1-Three-prototypes-hand-mounted.jpg))
+([More images](https://goo.gl/photos/LNhoHUZJssGUk7si8))
+
 * **2016/09/14**: The **10 PCBs** (**V1.1-RC1**) from PCBway has arrived to Pinos del valle (Granada, Spain)!  
  [[https://github.com/FPGAwars/icezum/raw/v1.1-altium/wiki/v1.1-RC1/PCB-Icezum-Alhambra-v1.1-RC1-top.jpg|width=300px]]  
   ([Large image](https://github.com/FPGAwars/icezum/raw/v1.1-altium/wiki/v1.1-RC1/PCB-Icezum-Alhambra-v1.1-RC1-top.jpg))
