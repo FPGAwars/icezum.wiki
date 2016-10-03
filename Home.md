@@ -142,6 +142,8 @@ Because the Papilio boards are based on Xilinx FPGAs, that **do NOT have opensou
 
 ## News
 
+* **2016/09/24**: Talk about Opensource FPGAs at the Madrid Mini maker faire (in spanish). The icezum Alhambra v1.1-RC1 is shown ([More information](https://github.com/Obijuan/myslides/wiki/2016_09_24-Madrid-Maker-faire:FPGAwars-explorando-el-lado-libre)) ([Pictures](https://goo.gl/photos/6FATTo7BATbypyBV9))
+
 * **2016/09/23**: The Icezum Alhambra v1.1-RC1 is shown for the first time in Granada University. Demos are performed during the talk: "FPGAs libres"(in spanish) ([More information](https://github.com/Obijuan/myslides/wiki/2016_09_23-Granada-Geek-FPGAs-Libres)) ([Pictures](https://goo.gl/photos/tQLoQrpZGNPAuqMD9))
 
 * **2016/09/22**: Three Icezum Alhambra V1.1-RC1 are hand mounted and tested. They work ok!  
