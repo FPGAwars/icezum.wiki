@@ -26,7 +26,10 @@ OpenFPGA development made easy
 * Reset pushbutton
 * 8 general purpose leds (user leds)
 * 2 general purpose pushbuttons
+* TX/RX leds
+* Configuration in process led
 * 4 analogue inputs though I2C bus
+* Hardware protection against short-circuits, reverse polarity and so on
 
 ## Introduction
 
