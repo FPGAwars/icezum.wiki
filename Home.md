@@ -245,7 +245,9 @@ Icezum Alhambra releases and EDA tools used over time
 
  * **2016/04/20**: In paralell with the V1.0K version, Eladio started to work on the V1.1, which is the one that will be manufactured for the backers. As there were still no Kicad version when Eladio started, It is being designed in Altium and will be migrated later to Kicad as the V1.1K version
  
- TODO
+ * **2016/09/22**: Three Icezum Alhambra V1.1-RC1 are hand mounted and tested. They work ok!. The PCBs were manufactured in pcbway. The design is validated
+
+ * **2016/010/03**: [Icezum Alhambra v1.1-RC1 is released](https://github.com/FPGAwars/icezum/releases/tag/v1.1-RC1)
  
 ### V1.1K
  
