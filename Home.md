@@ -60,6 +60,12 @@ Examples of use of the IceZUM Alhambra board. All of them are hardware: there is
 | [![Click to see the youtube video](http://img.youtube.com/vi/6I5Z70eewrg/0.jpg)](https://www.youtube.com/watch?v=6I5Z70eewrg) | Locomotion of a 3D-printed caterpillar-like robot ([VIDEO](https://www.youtube.com/watch?v=6I5Z70eewrg))
 | [![Click to see the youtube video](http://img.youtube.com/vi/gyDDh6DRrR0/0.jpg)](https://www.youtube.com/watch?v=gyDDh6DRrR0&index=8&list=PLmnz0JqIMEzX_SxjqFGRcvNZhgstKXkij) | Verilog-to-Bitstream Flow for iCE40 FPGAs in an ubuntu phone ([VIDEO](https://www.youtube.com/watch?v=gyDDh6DRrR0&index=8&list=PLmnz0JqIMEzX_SxjqFGRcvNZhgstKXkij))
 
+## Shields and Peripherics
+
+### Alhambra-led Board
+
+TODO
+
 ## Pinout
 
 * **Pinout**: ([PNG](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/icezum-pinout.png))([SVG](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/Icezum-alhambra-pinout.svg))([PDF](https://github.com/FPGAwars/icezum/raw/master/doc/pinout/icezum-pinout.pdf))
