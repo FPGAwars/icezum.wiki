@@ -59,6 +59,7 @@ Examples of use of the IceZUM Alhambra board. All of them are hardware: there is
 | [![Click to see the youtube video](http://img.youtube.com/vi/WqHZbmAPIW4/0.jpg)](https://www.youtube.com/watch?v=WqHZbmAPIW4) | A 3D-printed robot following a black path ([VIDEO](https://www.youtube.com/watch?v=WqHZbmAPIW4))
 | [![Click to see the youtube video](http://img.youtube.com/vi/6I5Z70eewrg/0.jpg)](https://www.youtube.com/watch?v=6I5Z70eewrg) | Locomotion of a 3D-printed caterpillar-like robot ([VIDEO](https://www.youtube.com/watch?v=6I5Z70eewrg))
 | [![Click to see the youtube video](http://img.youtube.com/vi/gyDDh6DRrR0/0.jpg)](https://www.youtube.com/watch?v=gyDDh6DRrR0&index=8&list=PLmnz0JqIMEzX_SxjqFGRcvNZhgstKXkij) | Verilog-to-Bitstream Flow for iCE40 FPGAs in an ubuntu phone ([VIDEO](https://www.youtube.com/watch?v=gyDDh6DRrR0&index=8&list=PLmnz0JqIMEzX_SxjqFGRcvNZhgstKXkij))
+| [![Click to see the youtube video](http://img.youtube.com/vi/VZ_IasmPMYM/0.jpg)](https://www.youtube.com/watch?v=VZ_IasmPMYM) | Rasty! 8 3D-printable Alhambra-led boards connected to the Icezum Alhambra V1.1 ([VIDEO](https://www.youtube.com/watch?v=VZ_IasmPMYM))
 
 ## Shields and Peripherals
 
