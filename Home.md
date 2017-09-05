@@ -4,7 +4,7 @@
 
 ![](https://github.com/FPGAwars/icezum/raw/master/wiki/V1.1-RC1/icezum-alhambra-v1.1.jpg)
 
-OpenFPGA development made easy
+OpenFPGA development made easy. If your are interested in getting one board, please go to [AlhambraBits](https://alhambrabits.com/buy/)
 
 ## Features
 
